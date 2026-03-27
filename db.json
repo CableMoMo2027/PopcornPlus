@@ -1,0 +1,6 @@
+{
+  "products": [
+    { "id": 1, "name": "AKG N700NCM2 Wireless Headphones", "price": 199, "detail": "ANC over-ear", "imageUrl": "https://..." },
+    { "id": 2, "name": "AIAIAI TMA-2 Modular Headphones", "price": 199, "detail": "Modular design", "imageUrl": "https://..." }
+  ]
+}
